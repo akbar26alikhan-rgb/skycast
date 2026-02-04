@@ -1,0 +1,7 @@
+{
+  "name": "SkyCast AI",
+  "description": "A world-class weather application featuring AI-powered forecasts, real-time tracking, and personalized travel advice using Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
